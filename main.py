@@ -1,5 +1,6 @@
 #pong de yo
 #25/6/2025
+
 import configuracion as config
 import pygame as py
 import ballClass
@@ -112,5 +113,6 @@ while True:
     actulizar()
     py.display.flip()
     pantalla.fill(config.color_fondo)
+
 
  
