@@ -9,6 +9,7 @@ import playerClass
 
 
 
+
 def comenzar():
     global pantalla, pelota , player_1, player_2, players, fuente
     fuente = py.font.Font(None, 56)
@@ -116,3 +117,4 @@ while True:
 
 
  
+
